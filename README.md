@@ -66,7 +66,7 @@ Pay per result: **$0.0015 per post delivered**, plus a minimal Actor start fee (
 
 **[Telegram News Monitor — Apify Store](https://apify.com/apitory/telegram-news-monitor)**
 
-Support: apitoryhq@gmail.com.
+Support: support@apitory.com.
 
 ---
 
